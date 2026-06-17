@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🚔 نظام الشرطة | JUST&WNR</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage">
+<div class="login-box">
+<h2>🚔 تسجيل الدخول</h2>
+
+<input id="user" placeholder="يوزر">
+<input id="pass" type="password" placeholder="باسورد">
+
+<button class="main-btn" onclick="login()">دخول</button>
+<p id="err"></p>
+</div>
+</div>
+
+<!-- APP -->
+<div id="app">
+
+<div class="header">
+<h2>🚔 نظام الشرطة</h2>
+<button class="danger" onclick="logout()">خروج</button>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h3>➕ إضافة موظف</h3>
+<input id="empName" placeholder="اسم">
+<input id="empPoints" type="number" placeholder="نقاط">
+<button class="main-btn" onclick="add()">إضافة</button>
+</div>
+
+<div class="card" style="grid-column:span 2;">
+<h3>👮 الموظفين</h3>
+
+<table>
+<thead>
+<tr>
+<th>الاسم</th>
+<th>النقاط</th>
+<th>الرتبة</th>
+<th>التحكم</th>
+</tr>
+</thead>
+<tbody id="tb"></tbody>
+</table>
+</div>
+
+<div class="card" style="grid-column:span 2;">
+<canvas id="chart"></canvas>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
